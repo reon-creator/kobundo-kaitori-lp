@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "build": "node build-site.mjs"
+    "build": "node build-site.mjs",
+    "build:vercel": "node build-vercel.mjs"
   },
   "dependencies": {}
 }

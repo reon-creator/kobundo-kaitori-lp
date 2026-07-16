@@ -1,3 +1,5 @@
 {
-  "project_id": "appgprj_6a58a899326c819187cb2b5e1291cadc"
+  "project_id": "appgprj_6a58a899326c819187cb2b5e1291cadc",
+  "build_command": "npm run build",
+  "output_dir": "dist"
 }

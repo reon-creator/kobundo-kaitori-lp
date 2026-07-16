@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html story.html styles.css script.js dist/ && cp -R assets dist/assets"
+  },
+  "dependencies": {}
+}
